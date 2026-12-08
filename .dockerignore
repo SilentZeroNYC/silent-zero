@@ -1,0 +1,15 @@
+.venv/
+.git/
+.gitignore
+__pycache__/
+*.pyc
+.pytest_cache/
+output/
+pgdata/
+*.db
+*.sqlite3
+.env
+.env.*
+!.env.example
+Dockerfile
+docker-compose.yml
