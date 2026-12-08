@@ -1,0 +1,367 @@
+[
+  {
+    "id": "emp-001",
+    "display_name": "Employee 01",
+    "email": "emp01@example.com",
+    "department": "Finance",
+    "job_title": "Financial Analyst",
+    "roles": [
+      "Finance-Read",
+      "Reporting-Export"
+    ],
+    "permissions": [
+      "read:ledger",
+      "export:reports"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-12-07T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-002",
+    "display_name": "Employee 02",
+    "email": "emp02@example.com",
+    "department": "Sales",
+    "job_title": "Account Executive",
+    "roles": [
+      "Sales-Edit"
+    ],
+    "permissions": [
+      "edit:deals",
+      "read:customers"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-12-06T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-003",
+    "display_name": "Employee 03",
+    "email": "emp03@example.com",
+    "department": "Engineering",
+    "job_title": "Software Engineer",
+    "roles": [
+      "Eng-Edit"
+    ],
+    "permissions": [
+      "edit:code",
+      "read:pipelines"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-12-05T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-004",
+    "display_name": "Employee 04",
+    "email": "emp04@example.com",
+    "department": "HR",
+    "job_title": "HR Specialist",
+    "roles": [
+      "HR-Read"
+    ],
+    "permissions": [
+      "read:personnel"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-12-04T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-005",
+    "display_name": "Employee 05",
+    "email": "emp05@example.com",
+    "department": "Marketing",
+    "job_title": "Marketing Manager",
+    "roles": [
+      "Mkt-Edit"
+    ],
+    "permissions": [
+      "edit:campaigns"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-12-03T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-006",
+    "display_name": "Employee 06",
+    "email": "emp06@example.com",
+    "department": "Finance",
+    "job_title": "Financial Analyst",
+    "roles": [
+      "Finance-Read",
+      "Reporting-Export"
+    ],
+    "permissions": [
+      "read:ledger",
+      "export:reports"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-12-02T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-007",
+    "display_name": "Employee 07",
+    "email": "emp07@example.com",
+    "department": "Sales",
+    "job_title": "Account Executive",
+    "roles": [
+      "Sales-Edit"
+    ],
+    "permissions": [
+      "edit:deals",
+      "read:customers"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-12-01T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-008",
+    "display_name": "Employee 08",
+    "email": "emp08@example.com",
+    "department": "Engineering",
+    "job_title": "Software Engineer",
+    "roles": [
+      "Eng-Edit"
+    ],
+    "permissions": [
+      "edit:code",
+      "read:pipelines"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-11-30T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-009",
+    "display_name": "Employee 09",
+    "email": "emp09@example.com",
+    "department": "HR",
+    "job_title": "HR Specialist",
+    "roles": [
+      "HR-Read"
+    ],
+    "permissions": [
+      "read:personnel"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-11-29T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-010",
+    "display_name": "Employee 10",
+    "email": "emp10@example.com",
+    "department": "Marketing",
+    "job_title": "Marketing Manager",
+    "roles": [
+      "Mkt-Edit"
+    ],
+    "permissions": [
+      "edit:campaigns"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-11-28T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-011",
+    "display_name": "Bob Martinez",
+    "email": "bob.martinez@example.com",
+    "department": "Sales",
+    "job_title": "Account Executive",
+    "roles": [
+      "Sales-Edit",
+      "Finance-Read",
+      "Finance-Edit"
+    ],
+    "permissions": [
+      "edit:deals",
+      "read:ledger",
+      "write:ledger"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-12-05T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-012",
+    "display_name": "Carol Nguyen",
+    "email": "carol.nguyen@example.com",
+    "department": "Marketing",
+    "job_title": "Marketing Manager",
+    "roles": [
+      "Mkt-Edit"
+    ],
+    "permissions": [
+      "edit:campaigns"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-06-11T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-013",
+    "display_name": "Dave Kim",
+    "email": "dave.kim@example.com",
+    "department": "Engineering",
+    "job_title": "Platform Engineer",
+    "roles": [
+      "Eng-Edit"
+    ],
+    "permissions": [
+      "edit:code",
+      "edit:pipelines"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-12-06T22:07:00.485627Z",
+    "mfa_enabled": false,
+    "privileged_groups": [
+      "Domain Admins"
+    ]
+  },
+  {
+    "id": "emp-014",
+    "display_name": "Eve Rossi",
+    "email": "eve.rossi@example.com",
+    "department": "Finance",
+    "job_title": "Former Controller",
+    "roles": [
+      "Finance-Edit",
+      "Finance-Read"
+    ],
+    "permissions": [
+      "write:ledger",
+      "read:ledger"
+    ],
+    "status": "terminated",
+    "last_sign_in": "2026-11-08T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": [
+      "Finance Approvers"
+    ]
+  },
+  {
+    "id": "emp-015",
+    "display_name": "Employee 15",
+    "email": "emp15@example.com",
+    "department": "Finance",
+    "job_title": "Financial Analyst",
+    "roles": [
+      "Finance-Read",
+      "Reporting-Export"
+    ],
+    "permissions": [
+      "read:ledger",
+      "export:reports"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-12-03T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-016",
+    "display_name": "Employee 16",
+    "email": "emp16@example.com",
+    "department": "Sales",
+    "job_title": "Account Executive",
+    "roles": [
+      "Sales-Edit"
+    ],
+    "permissions": [
+      "edit:deals",
+      "read:customers"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-12-02T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-017",
+    "display_name": "Employee 17",
+    "email": "emp17@example.com",
+    "department": "Engineering",
+    "job_title": "Software Engineer",
+    "roles": [
+      "Eng-Edit"
+    ],
+    "permissions": [
+      "edit:code",
+      "read:pipelines"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-12-01T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-018",
+    "display_name": "Employee 18",
+    "email": "emp18@example.com",
+    "department": "HR",
+    "job_title": "HR Specialist",
+    "roles": [
+      "HR-Read"
+    ],
+    "permissions": [
+      "read:personnel"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-11-30T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-019",
+    "display_name": "Employee 19",
+    "email": "emp19@example.com",
+    "department": "Marketing",
+    "job_title": "Marketing Manager",
+    "roles": [
+      "Mkt-Edit"
+    ],
+    "permissions": [
+      "edit:campaigns"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-11-29T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  },
+  {
+    "id": "emp-020",
+    "display_name": "Employee 20",
+    "email": "emp20@example.com",
+    "department": "Finance",
+    "job_title": "Financial Analyst",
+    "roles": [
+      "Finance-Read",
+      "Reporting-Export"
+    ],
+    "permissions": [
+      "read:ledger",
+      "export:reports"
+    ],
+    "status": "active",
+    "last_sign_in": "2026-11-28T22:07:00.485627Z",
+    "mfa_enabled": true,
+    "privileged_groups": []
+  }
+]
