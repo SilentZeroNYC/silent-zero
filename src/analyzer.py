@@ -1,11 +1,8 @@
 import json
 from datetime import datetime, timezone
 from pathlib import Path
-from src.models import Identity
 from src import policies
-
-def load_identities(path: Path):
-    return [Identity(**item) for item in json.loads(path.read_text())]
+from src.connectors import get_provider
 
 def analyze(identities):
     findings = []
@@ -26,7 +23,7 @@ def analyze(identities):
 
 if __name__ == "__main__":
     root = Path(__file__).resolve().parent.parent
-    identities = load_identities(root / "data" / "employees.json")
+    identities = list(get_provider().list_identities())
     report = analyze(identities)
     out = root / "output" / "risk_report.json"
     out.parent.mkdir(exist_ok=True)
