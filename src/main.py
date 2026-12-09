@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
-from src.db import SessionLocal, AuditEvent
+from src.db import SessionLocal, AuditEvent, Ticket
+from src.detect import run_detections
 
 app = FastAPI(title="Silent Zero Lifecycle API")
 
@@ -45,3 +46,59 @@ def list_audit():
             "detail": r.detail} for r in rows]
     db.close()
     return out
+
+
+@app.post("/detections/run")
+def detections_run():
+    """Run all detection rules against the active provider (PROVIDER_MODE)."""
+    return run_detections()
+
+
+@app.get("/tickets")
+def list_tickets(status: str | None = None):
+    db = SessionLocal()
+    q = db.query(Ticket).order_by(Ticket.created_at.desc())
+    if status:
+        q = q.filter(Ticket.status == status)
+    rows = q.all()
+    out = [
+        {
+            "id": r.id,
+            "created_at": r.created_at.isoformat() if r.created_at else None,
+            "type": r.detection_type,
+            "identity": r.identity_id,
+            "name": r.identity_name,
+            "provider": r.provider,
+            "status": r.status,
+            "summary": r.summary,
+        }
+        for r in rows
+    ]
+    db.close()
+    return out
+
+
+@app.post("/tickets/{tid}/investigate")
+def investigate(tid: str):
+    db = SessionLocal()
+    t = db.query(Ticket).filter_by(id=tid).first()
+    if not t:
+        db.close()
+        return {"error": "ticket not found"}
+    t.status = "investigating"
+    db.commit()
+    db.close()
+    return {"id": tid, "status": "investigating"}
+
+
+@app.post("/tickets/{tid}/close")
+def close(tid: str):
+    db = SessionLocal()
+    t = db.query(Ticket).filter_by(id=tid).first()
+    if not t:
+        db.close()
+        return {"error": "ticket not found"}
+    t.status = "closed"
+    db.commit()
+    db.close()
+    return {"id": tid, "status": "closed"}

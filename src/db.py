@@ -10,8 +10,10 @@ engine = create_engine(DATABASE_URL, future=True)
 SessionLocal = sessionmaker(bind=engine, future=True)
 Base = declarative_base()
 
+
 def utcnow():
     return datetime.now(timezone.utc)
+
 
 class AuditEvent(Base):
     __tablename__ = "audit_events"
@@ -23,4 +25,18 @@ class AuditEvent(Base):
     provider = Column(String, default="mock")
     detail = Column(Text)
 
+
+class Ticket(Base):
+    __tablename__ = "tickets"
+    id = Column(String, primary_key=True, default=lambda: str(uuid.uuid4()))
+    created_at = Column(DateTime(timezone=True), default=utcnow)
+    detection_type = Column(String)
+    identity_id = Column(String)
+    identity_name = Column(String)
+    provider = Column(String)
+    status = Column(String, default="open")   # open | investigating | closed
+    summary = Column(Text)
+
+
+# Must be at the bottom — only sees classes defined above this line.
 Base.metadata.create_all(engine)
